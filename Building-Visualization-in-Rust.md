@@ -9,3 +9,7 @@ Qt is an industrial-grade GUI that
 https://github.com/emilk/egui
 
 egui is a simple purely rust GUI that
+
+## Slint
+
+https://slint.rs/
